@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
   s.name             = 'BLETool'
-  s.version          = '0.1.0'
+  s.version          = '1.0.0'
   s.summary          = 'A short description of BLETool.'
-  s.description      = <<-DESC
+  s.description      = 'This is a tool for bluetooth low energy.'
   s.homepage         = 'https://github.com/inhua/BLETool'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { { 'inhua' => 'dev@inhua.com' } }
+  s.author           = { 'inhua' => 'dev@inhua.com'  }
   s.source           = { :git => 'https://github.com/inhua/BLETool.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '18.1'
